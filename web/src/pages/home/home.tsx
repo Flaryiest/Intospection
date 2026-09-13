@@ -25,10 +25,20 @@ export function Home() {
         <>
             <h1 className={styles.title}>Hi! I'm Eric.</h1>
             <p className={styles.subtitle}>
-                17 y/o Chinese Canadian living in Canada. Currently
-                sidequesting and exploring the world, one step at a time.
-                Most recently I have been working at a few startups,
+                Chinese Canadian and first year science student at UBC.
+                Currently sidequesting and exploring the world, one step at
+                a time. Most recently I have been working at a few startups,
                 including{' '}
+                <a
+                    href="https://hamming.ai"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.externalLink}
+                >
+                    Hamming AI
+                    <Arrow />
+                </a>{' '}
+                <span className={styles.dim}>(YC S24)</span> and{' '}
                 <a
                     href="https://magichour.ai"
                     target="_blank"

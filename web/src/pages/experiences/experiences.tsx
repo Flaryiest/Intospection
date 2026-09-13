@@ -14,7 +14,30 @@ export default function Experiences() {
             <div className={styles.columns}>
                 <div className={styles.main}>
                     <section className={styles.section}>
-                        <h2 className={styles.sectionTitle}>Work</h2>                        
+                        <h2 className={styles.sectionTitle}>Work</h2>
+                        <div className={styles.entry}>
+                            <div className={styles.entryHeader}>
+                                <h3 className={styles.entryTitle}>
+                                    <a
+                                        href="https://hamming.ai"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className={styles.link}
+                                    >
+                                        Hamming AI
+                                    </a>
+                                </h3>
+                                <span className={styles.entryMeta}>
+                                    YC S24 SWE Intern
+                                </span>
+                            </div>
+                            <p className={styles.entryDesc}>
+                                Testing for AI voice agents. Breaking,
+                                testing, and red teaming them before you
+                                talk to them.
+                            </p>
+                        </div>
+
                         <div className={styles.entry}>
                             <div className={styles.entryHeader}>
                                 <h3 className={styles.entryTitle}>
@@ -230,9 +253,9 @@ export default function Experiences() {
                     <div className={styles.asideCard}>
                         <h3 className={styles.asideLabel}>Now</h3>
                         <ul className={styles.asideList}>
-                            <li>Figuring out what to do next</li>
+                            <li>Breaking voice agents at Hamming AI</li>
+                            <li>Studying science at UBC</li>
                             <li>Exploring anything that seems interesting</li>
-                            <li>Finishing high school</li>
                         </ul>
                     </div>
 
