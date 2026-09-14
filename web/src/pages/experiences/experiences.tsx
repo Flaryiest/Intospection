@@ -175,6 +175,22 @@ export default function Experiences() {
                         <div className={styles.log}>
                             <div className={styles.logItem}>
                                 <span className={styles.logTitle}>
+                                    YC Startup School 2026
+                                </span>
+                                <span className={styles.logNote}>
+                                    Flown out to SF
+                                </span>
+                            </div>
+                            <div className={styles.logItem}>
+                                <span className={styles.logTitle}>
+                                    Hack The Change 2025
+                                </span>
+                                <span className={styles.logNote}>
+                                    3rd Place Winner. Won $2,000, ran it back
+                                </span>
+                            </div>
+                            <div className={styles.logItem}>
+                                <span className={styles.logTitle}>
                                     Hack The Change 2024
                                 </span>
                                 <span className={styles.logNote}>
