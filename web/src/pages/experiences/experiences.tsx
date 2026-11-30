@@ -73,6 +73,9 @@ export default function Experiences() {
                                         nwPlus
                                     </a>
                                 </h3>
+                                <span className={styles.entryMeta}>
+                                    Developer
+                                </span>
                             </div>
                             <p className={styles.entryDesc}>
                                 Hosting the largest hackathons in Western
