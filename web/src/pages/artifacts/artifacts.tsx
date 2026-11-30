@@ -87,7 +87,7 @@ export default function Artifacts() {
                                         }
                                     >
                                         <span className={styles.labelFull}>
-                                            Internalization
+                                            Appreciation
                                         </span>
                                         <span className={styles.labelShort}>
                                             Score
@@ -160,7 +160,7 @@ export default function Artifacts() {
                                 <ScoreRing
                                     value={selected.internalization}
                                     color="green"
-                                    label="Internalization"
+                                    label="Appreciation"
                                 />
                             )}
                         </div>

@@ -25,7 +25,7 @@ export function Home() {
         <>
             <h1 className={styles.title}>Hi! I'm Eric.</h1>
             <p className={styles.subtitle}>
-                Chinese Canadian and first year science student at UBC.
+                Canadian science student at UBC.
                 Currently sidequesting and exploring the world, one step at
                 a time. Most recently I have been working at a few startups,
                 including{' '}

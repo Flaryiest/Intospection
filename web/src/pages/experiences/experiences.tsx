@@ -65,6 +65,25 @@ export default function Experiences() {
                             <div className={styles.entryHeader}>
                                 <h3 className={styles.entryTitle}>
                                     <a
+                                        href="https://nwplus.io"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className={styles.link}
+                                    >
+                                        nwPlus
+                                    </a>
+                                </h3>
+                            </div>
+                            <p className={styles.entryDesc}>
+                                Hosting the largest hackathons in Western
+                                Canada.
+                            </p>
+                        </div>
+
+                        <div className={styles.entry}>
+                            <div className={styles.entryHeader}>
+                                <h3 className={styles.entryTitle}>
+                                    <a
                                         href="https://heartline.app"
                                         target="_blank"
                                         rel="noopener noreferrer"
@@ -120,16 +139,15 @@ export default function Experiences() {
                         <div className={styles.entry}>
                             <div className={styles.entryHeader}>
                                 <h3 className={styles.entryTitle}>
-                                    Linear Algebra
+                                    Probability
                                 </h3>
                                 <span className={styles.entryMeta}>
                                     currently
                                 </span>
                             </div>
                             <p className={styles.entryDesc}>
-                                Studying the language that makes
-                                everything from graphics to machine
-                                learning actually work.
+                                Learning to reason about uncertainty,
+                                which turns out to be most things.
                             </p>
                         </div>
 
